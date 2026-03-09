@@ -37,6 +37,6 @@ class FleetqBridge < Formula
   end
 
   test do
-    assert_match "0.2.0", shell_output("#{bin}/fleetq-bridge version")
+    assert_match "0.2.0", shell_output("#{bin}/fleetq-bridge --version")
   end
 end
